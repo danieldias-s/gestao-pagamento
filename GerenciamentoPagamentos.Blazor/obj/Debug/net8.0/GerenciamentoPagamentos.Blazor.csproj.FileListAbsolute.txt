@@ -43,3 +43,4 @@ C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Bla
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Blazor\obj\Debug\net8.0\GerenciamentoPagamentos.Blazor.pdb
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Blazor\obj\Debug\net8.0\GerenciamentoPagamentos.Blazor.genruntimeconfig.cache
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Blazor\obj\Debug\net8.0\ref\GerenciamentoPagamentos.Blazor.dll
+C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Blazor\obj\Debug\net8.0\GerenciamentoPagamentos.Blazor.sourcelink.json

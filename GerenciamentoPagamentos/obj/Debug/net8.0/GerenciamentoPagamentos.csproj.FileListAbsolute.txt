@@ -118,3 +118,4 @@ C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos\obj
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos\obj\Debug\net8.0\GerenciamentoPagamentos.pdb
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos\obj\Debug\net8.0\GerenciamentoPagamentos.genruntimeconfig.cache
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos\obj\Debug\net8.0\ref\GerenciamentoPagamentos.dll
+C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos\obj\Debug\net8.0\GerenciamentoPagamentos.sourcelink.json

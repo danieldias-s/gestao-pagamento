@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.infrastructure\\data\\pagamentosdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|solutionrelative:gerenciamentopagamentos.infrastructure\\data\\pagamentosdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.infrastructure\\migrations\\pagamentosdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|solutionrelative:gerenciamentopagamentos.infrastructure\\migrations\\pagamentosdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -33,10 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.application\\dtos\\criarplanodepagamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|solutionrelative:gerenciamentopagamentos.application\\dtos\\criarplanodepagamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\controllers\\responsaveiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -102,11 +114,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "PagamentosDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContextFactory.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContextFactory.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:07:30.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\appsettings.json",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\appsettings.json",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\appsettings.json",
+              "RelativeToolTip": "GerenciamentoPagamentos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T14:06:04.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
@@ -118,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "CentroDeCusto.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
@@ -130,7 +167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "PlanoDePagamentoAppService.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
@@ -142,7 +179,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Program.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:59:07.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PagamentosDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Migrations\\PagamentosDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Infrastructure\\Migrations\\PagamentosDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Migrations\\PagamentosDbContextModelSnapshot.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Infrastructure\\Migrations\\PagamentosDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:07:22.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "CriarPlanoDePagamentoDto.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
@@ -154,19 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
-              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Program.cs",
-              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
-              "RelativeToolTip": "GerenciamentoPagamentos\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:59:07.748Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "ResponsaveisController.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
@@ -178,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Index.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
@@ -186,12 +235,11 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:55:20.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:55:20.392Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "PagamentosDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
@@ -203,7 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "NovoPlano.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
@@ -215,7 +263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Cobranca.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
@@ -227,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "PlanosDePagamentoController.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
@@ -239,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "CobrancasController.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
@@ -251,7 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "CentrosDeCustoController.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
@@ -263,7 +311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\appsettings.json",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\appsettings.json",
@@ -275,7 +323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Program.cs",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Program.cs",
@@ -287,7 +335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "App.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\App.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\App.razor",
@@ -299,7 +347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
@@ -311,73 +359,73 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "Responsaveis.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:57:01.44Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "PlanosResponsavel.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:56:57.849Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "Planos.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIsAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAHgAAAAAAAAAAIBJwIsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:56:49.716Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 24,
               "Title": "PlanoDetalhe.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
-              "ViewState": "AgIAAIoAAAAAAAAAAAAAAEoAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAIcAAAAAAAAAAIBJwEoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:55:50.217Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "PagamentoCobranca.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
-              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIUAAABLAAAAAAAAAA==",
+              "ViewState": "AgIAAHIAAAAAAAAAAIBJwIUAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:55:37.946Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 25,
               "Title": "NovoResponsavel.razor",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
               "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAIBJwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-17T10:55:30.922Z"
             }

@@ -22,3 +22,4 @@ C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Inf
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Infrastructure\obj\Debug\net8.0\GerenciamentoPagamentos.Infrastructure.pdb
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Infrastructure\obj\Debug\net8.0\GerenciamentoPagamentos.Infrastructure.genruntimeconfig.cache
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Infrastructure\obj\Debug\net8.0\ref\GerenciamentoPagamentos.Infrastructure.dll
+C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Infrastructure\obj\Debug\net8.0\GerenciamentoPagamentos.Infrastructure.sourcelink.json

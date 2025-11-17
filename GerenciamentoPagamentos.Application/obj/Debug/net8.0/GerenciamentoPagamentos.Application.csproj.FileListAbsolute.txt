@@ -28,3 +28,4 @@ C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.App
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Application\obj\Debug\net8.0\refint\GerenciamentoPagamentos.Application.dll
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Application\obj\Debug\net8.0\GerenciamentoPagamentos.Application.pdb
 C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Application\obj\Debug\net8.0\ref\GerenciamentoPagamentos.Application.dll
+C:\Users\Daniel\source\repos\GerenciamentoPagamentos\GerenciamentoPagamentos.Application\obj\Debug\net8.0\GerenciamentoPagamentos.Application.sourcelink.json

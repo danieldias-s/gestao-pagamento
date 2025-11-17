@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GerenciamentoPagamentos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66eb8541c8a9731b63b0ee1c9d32cda606f6f00f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dacb67cbaaebd43f57c29048d9d81ff801af296b")]
 [assembly: System.Reflection.AssemblyProductAttribute("GerenciamentoPagamentos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GerenciamentoPagamentos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
