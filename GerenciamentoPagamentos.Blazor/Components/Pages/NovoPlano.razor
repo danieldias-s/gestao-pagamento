@@ -1,0 +1,205 @@
+﻿@page "/responsaveis/{ResponsavelId:int}/novo-plano"
+@using GerenciamentoPagamentos.Application.Dtos
+@using GerenciamentoPagamentos.Domain.Enums
+@using System.Net.Http.Json
+@inject HttpClient Http
+@inject NavigationManager Nav
+@rendermode InteractiveServer
+
+<h3>Novo plano de pagamento para o responsável @ResponsavelId</h3>
+
+@if (!string.IsNullOrEmpty(error))
+{
+    <div class="alert alert-danger">@error</div>
+}
+
+@if (carregandoCentros)
+{
+    <p>Carregando centros de custo...</p>
+}
+else
+{
+    <EditForm Model="@model"
+              OnValidSubmit="SalvarPlanoAsync"
+              FormName="NovoPlanoForm">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Centro de custo</label>
+            <InputSelect @bind-Value="model.CentroDeCustoId" class="form-control">
+                <option value="">Selecione...</option>
+                @foreach (var cc in CentrosDeCusto)
+                {
+                    <option value="@cc.Id">@cc.Nome (@cc.Id)</option>
+                }
+            </InputSelect>
+        </div>
+
+        <h5>Configuração do plano</h5>
+
+        <div class="mb-3">
+            <label class="form-label">Valor total</label>
+            <InputNumber @bind-Value="model.ValorTotal" class="form-control" step="0.01" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Quantidade de parcelas</label>
+            <InputSelect @bind-Value="model.Parcelas" class="form-control">
+                @for (int i = 1; i <= 12; i++)
+                {
+                    <option value="@i">@i parcela(s)</option>
+                }
+            </InputSelect>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Data da primeira parcela</label>
+            <InputDate @bind-Value="model.DataPrimeiraParcela" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Método de pagamento</label>
+            <InputSelect @bind-Value="model.MetodoPagamento" class="form-control">
+                @foreach (MetodoPagamento mp in Enum.GetValues(typeof(MetodoPagamento)))
+                {
+                    <option value="@mp">@mp</option>
+                }
+            </InputSelect>
+        </div>
+
+        <div class="mt-3">
+            <button type="submit" class="btn btn-primary">Salvar plano</button>
+            <button type="button" class="btn btn-secondary ms-2" @onclick="Cancelar">
+                Cancelar
+            </button>
+        </div>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int ResponsavelId { get; set; }
+
+    private NovoPlanoViewModel model = new();
+    private List<CentroDeCustoDto> CentrosDeCusto = new();
+    private bool carregandoCentros = true;
+    private string? error;
+
+    protected override async Task OnInitializedAsync()
+    {
+        error = null;
+        carregandoCentros = true;
+
+        model = new NovoPlanoViewModel();
+
+        try
+        {
+            CentrosDeCusto =
+                await Http.GetFromJsonAsync<List<CentroDeCustoDto>>("centros-de-custo")
+                ?? new List<CentroDeCustoDto>();
+        }
+        catch (Exception ex)
+        {
+            error = $"Erro ao carregar centros de custo: {ex.Message}";
+        }
+        finally
+        {
+            carregandoCentros = false;
+        }
+    }
+
+    private void Cancelar()
+        => Nav.NavigateTo($"/responsaveis/{ResponsavelId}/planos");
+
+    private async Task SalvarPlanoAsync()
+    {
+        error = null;
+
+        if (model.CentroDeCustoId <= 0)
+        {
+            error = "Selecione um centro de custo.";
+            return;
+        }
+
+        if (model.ValorTotal <= 0)
+        {
+            error = "O valor total deve ser maior que zero.";
+            return;
+        }
+
+        if (model.Parcelas < 1)
+        {
+            error = "Escolha pelo menos 1 parcela.";
+            return;
+        }
+
+        // Geração automática das cobranças
+        var cobrancas = new List<object>();
+        var valorParcela = Math.Round(model.ValorTotal / model.Parcelas, 2);
+
+        for (int i = 0; i < model.Parcelas; i++)
+        {
+            var vencimento = AjustarDataParaMes(model.DataPrimeiraParcela, i);
+
+            cobrancas.Add(new
+            {
+                Valor = valorParcela,
+                DataVencimento = vencimento,
+                MetodoPagamento = model.MetodoPagamento
+            });
+        }
+
+        var request = new
+        {
+            ResponsavelId = ResponsavelId,
+            CentroDeCustoId = model.CentroDeCustoId,
+            Cobrancas = cobrancas
+        };
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("planos-de-pagamento", request);
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var conteudo = await response.Content.ReadAsStringAsync();
+                error = $"Erro ao salvar plano: {conteudo}";
+                return;
+            }
+
+            Nav.NavigateTo($"/responsaveis/{ResponsavelId}/planos");
+        }
+        catch (Exception ex)
+        {
+            error = $"Erro ao salvar plano: {ex.Message}";
+        }
+    }
+
+    private DateTime AjustarDataParaMes(DateTime dataBase, int meses)
+    {
+        var ano = dataBase.Year;
+        var mes = dataBase.Month + meses;
+
+        ano += (mes - 1) / 12;
+        mes = ((mes - 1) % 12) + 1;
+
+        var dia = Math.Min(dataBase.Day, DateTime.DaysInMonth(ano, mes));
+
+        return new DateTime(ano, mes, dia);
+    }
+
+    public class NovoPlanoViewModel
+    {
+        public int CentroDeCustoId { get; set; }
+        public decimal ValorTotal { get; set; }
+        public int Parcelas { get; set; } = 1;
+        public DateTime DataPrimeiraParcela { get; set; } = DateTime.Today;
+        public MetodoPagamento MetodoPagamento { get; set; } = MetodoPagamento.Boleto;
+    }
+
+    public class CentroDeCustoDto
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+    }
+}

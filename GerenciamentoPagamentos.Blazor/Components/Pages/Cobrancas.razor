@@ -1,0 +1,291 @@
+﻿@page "/cobrancas"
+@rendermode InteractiveServer
+
+@inject IJSRuntime JS
+@inject HttpClient Http
+
+<h3>Cobranças</h3>
+
+<div class="mb-3">
+    <label>Responsável</label>
+    <select class="form-select" @bind="ResponsavelSelecionadoId">
+        <option value="@((int?)null)">Selecione...</option>
+        @foreach (var r in responsaveis)
+        {
+            <option value="@r.Id">@r.Nome</option>
+        }
+    </select>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(mensagem))
+{
+    <div class="alert @(erro ? "alert-danger" : "alert-success")">
+        @mensagem
+    </div>
+}
+
+@if (responsavelSelecionadoId != null)
+{
+    <div class="mb-3">
+        <strong>Total de cobranças:</strong> @quantidadeCobrancas
+    </div>
+
+    @if (carregandoCobrancas)
+    {
+        <p>Carregando cobranças...</p>
+    }
+    else if (cobrancas is null || !cobrancas.Any())
+    {
+        <p>Nenhuma cobrança encontrada para esse responsável.</p>
+    }
+    else
+    {
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Plano</th>
+                    <th>Valor</th>
+                    <th>Vencimento</th>
+                    <th>Método</th>
+                    <th>Código Pagamento</th>
+                    <th>Status</th>
+                    <th>Vencida?</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in cobrancas)
+                {
+                    bool vencida = !c.Paga && !c.Cancelada && c.DataVencimento.Date < DateTime.Today;
+
+                    <tr class="@(vencida ? "table-danger" : "")">
+                        <td>@c.PlanoDescricao</td>
+                        <td>@c.Valor.ToString("C")</td>
+                        <td>@c.DataVencimento.ToString("dd/MM/yyyy")</td>
+                        <td>@c.MetodoPagamento</td>
+                        <td>@c.CodigoPagamento</td>
+                        <td>@c.Status</td>
+                        <td>@(vencida ? "Sim" : "Não")</td>
+                        <td>
+                           
+                            @if (!c.Paga && !c.Cancelada)
+                            {
+                                <button class="btn btn-sm btn-success me-1"
+                                        disabled="@(registrandoPagamentoId == c.Id || cancelandoCobrancaId == c.Id)"
+                                        @onclick="() => RegistrarPagamento(c)">
+                                    @(registrandoPagamentoId == c.Id ? "Processando..." : "Registrar Pagamento")
+                                </button>
+                            }
+
+                          
+                            @if (!c.Paga && !c.Cancelada)
+                            {
+                                <button class="btn btn-sm btn-danger"
+                                        disabled="@(cancelandoCobrancaId == c.Id || registrandoPagamentoId == c.Id)"
+                                        @onclick="() => ConfirmarECancelarAsync(c)">
+                                    @(cancelandoCobrancaId == c.Id ? "Cancelando..." : "Cancelar")
+                                </button>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}
+
+@code {
+
+
+
+    private List<ResponsavelDto> responsaveis = new();
+    private List<CobrancaDto>? cobrancas;
+    private bool carregandoCobrancas = false;
+
+    private int quantidadeCobrancas;
+
+    private string mensagem = "";
+    private bool erro = false;
+
+    private int registrandoPagamentoId = 0;
+    private int cancelandoCobrancaId = 0;
+
+    private int? responsavelSelecionadoId;
+
+    private int? ResponsavelSelecionadoId
+    {
+        get => responsavelSelecionadoId;
+        set
+        {
+            if (responsavelSelecionadoId != value)
+            {
+                responsavelSelecionadoId = value;
+                _ = CarregarCobrancasPorResponsavel();
+            }
+        }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        responsaveis = await Http.GetFromJsonAsync<List<ResponsavelDto>>("responsaveis") ?? new();
+    }
+
+    public class QuantidadeResponse
+    {
+        public int Quantidade { get; set; }
+    }
+
+    private async Task CarregarCobrancasPorResponsavel()
+    {
+        carregandoCobrancas = true;
+        mensagem = "";
+        erro = false;
+        cobrancas = null;
+        quantidadeCobrancas = 0;
+
+        if (responsavelSelecionadoId is null)
+        {
+            carregandoCobrancas = false;
+            return;
+        }
+
+        try
+        {
+            var id = responsavelSelecionadoId.Value;
+
+            cobrancas = await Http.GetFromJsonAsync<List<CobrancaDto>>($"responsaveis/{id}/cobrancas")
+                       ?? new List<CobrancaDto>();
+
+         
+            var qtdResp = await Http.GetFromJsonAsync<QuantidadeResponse>($"responsaveis/{id}/cobrancas/quantidade");
+            quantidadeCobrancas = qtdResp?.Quantidade ?? cobrancas.Count;
+        }
+        catch (Exception ex)
+        {
+            mensagem = "Erro ao carregar as cobranças: " + ex.Message;
+            erro = true;
+            cobrancas = new List<CobrancaDto>();
+            quantidadeCobrancas = 0;
+        }
+        finally
+        {
+            carregandoCobrancas = false;
+            StateHasChanged();
+        }
+    }
+
+    private async Task RegistrarPagamento(CobrancaDto cobranca)
+    {
+        registrandoPagamentoId = cobranca.Id;
+        mensagem = "";
+        erro = false;
+
+        try
+        {
+            var request = new
+            {
+                ValorPago = cobranca.Valor,
+                DataPagamento = DateTime.Now
+            };
+
+            var response = await Http.PostAsJsonAsync($"cobrancas/{cobranca.Id}/pagamentos", request);
+
+            if (response.IsSuccessStatusCode)
+            {
+                mensagem = "Pagamento registrado com sucesso!";
+                erro = false;
+
+                await CarregarCobrancasPorResponsavel();
+            }
+            else
+            {
+                var e = await response.Content.ReadAsStringAsync();
+                mensagem = "Erro ao registrar pagamento: " + e;
+                erro = true;
+            }
+        }
+        catch (Exception ex)
+        {
+            mensagem = "Erro ao registrar pagamento: " + ex.Message;
+            erro = true;
+        }
+        finally
+        {
+            registrandoPagamentoId = 0;
+            StateHasChanged();
+        }
+    }
+
+   
+
+    private async Task ConfirmarECancelarAsync(CobrancaDto cobranca)
+    {
+       
+        var motivo = await JS.InvokeAsync<string>("prompt", "Motivo do cancelamento (opcional):", "Cobrança cancelada via UI");
+        if (motivo is null)
+            return; 
+
+        await CancelarCobrancaAsync(cobranca.Id, motivo);
+    }
+
+    private async Task CancelarCobrancaAsync(int cobrancaId, string motivo)
+    {
+        cancelandoCobrancaId = cobrancaId;
+        mensagem = "";
+        erro = false;
+
+        try
+        {
+            var dto = new
+            {
+                Reason = motivo,
+                CanceledBy = "web-ui" 
+            };
+
+            var resp = await Http.PostAsJsonAsync($"cobrancas/{cobrancaId}/cancelar", dto);
+
+            if (resp.IsSuccessStatusCode)
+            {
+                mensagem = "Cobrança cancelada com sucesso.";
+                erro = false;
+                await CarregarCobrancasPorResponsavel();
+            }
+            else
+            {
+                var body = await resp.Content.ReadAsStringAsync();
+                mensagem = $"Erro ao cancelar cobrança: {body}";
+                erro = true;
+            }
+        }
+        catch (Exception ex)
+        {
+            mensagem = "Erro ao cancelar cobrança: " + ex.Message;
+            erro = true;
+        }
+        finally
+        {
+            cancelandoCobrancaId = 0;
+            StateHasChanged();
+        }
+    }
+
+    public class ResponsavelDto
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+    }
+
+    public class CobrancaDto
+    {
+        public int Id { get; set; }
+        public string PlanoDescricao { get; set; } = string.Empty;
+        public decimal Valor { get; set; }
+        public DateTime DataVencimento { get; set; }
+        public string MetodoPagamento { get; set; } = string.Empty;
+        public string CodigoPagamento { get; set; } = string.Empty;
+        public string Status { get; set; } = string.Empty;
+
+        public bool Paga => string.Equals(Status?.Trim(), "PAGA", StringComparison.OrdinalIgnoreCase);
+        public bool Cancelada => string.Equals(Status?.Trim(), "CANCELADA", StringComparison.OrdinalIgnoreCase);
+    }
+}

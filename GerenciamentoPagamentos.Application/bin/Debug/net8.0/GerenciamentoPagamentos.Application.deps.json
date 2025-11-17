@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GerenciamentoPagamentos.Application/1.0.0": {
+        "dependencies": {
+          "GerenciamentoPagamentos.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GerenciamentoPagamentos.Application.dll": {}
+        }
+      },
+      "GerenciamentoPagamentos.Domain/1.0.0": {
+        "runtime": {
+          "GerenciamentoPagamentos.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GerenciamentoPagamentos.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GerenciamentoPagamentos.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

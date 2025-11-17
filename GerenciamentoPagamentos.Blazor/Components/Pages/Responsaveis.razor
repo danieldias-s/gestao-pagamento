@@ -1,0 +1,64 @@
+﻿@page "/responsaveis"
+
+@using GerenciamentoPagamentos.Application.Dtos
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<h3>Responsáveis</h3>
+
+<div class="mb-3 text-end">
+    <a class="btn btn-success" href="/responsaveis/novo">
+        Novo responsável
+    </a>
+</div>
+
+
+@if (responsaveis is null)
+{
+    <p>Carregando...</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in responsaveis)
+            {
+                <tr>
+                    <td>@r.Id</td>
+                    <td>@r.Nome</td>
+                    <td>
+                        <a class="btn btn-primary btn-sm"
+                           href="@($"/responsaveis/{r.Id}/planos")">
+                            Ver planos
+                        </a>
+
+                        <a class="btn btn-success btn-sm ms-2"
+                           href="@($"/responsaveis/{r.Id}/novo-plano")">
+                            Novo plano
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<ResponsavelDto>? responsaveis;
+
+    protected override async Task OnInitializedAsync()
+    {
+        responsaveis =
+            await Http.GetFromJsonAsync<List<ResponsavelDto>>("responsaveis");
+    }
+
+    void NovoResponsavel()
+        => Nav.NavigateTo("/responsaveis/novo");
+}

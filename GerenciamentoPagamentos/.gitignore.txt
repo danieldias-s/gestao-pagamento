@@ -1,0 +1,30 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build directories
+bin/
+obj/
+
+# Logs
+*.log
+
+# Publish outputs
+publish/
+
+# Temporary files
+*.tmp
+
+# Rider / JetBrains
+.idea/
+
+# ASP.NET Core secrets
+secrets.json
+
+# Node modules (para Blazor WASM/SPA)
+node_modules/
+
+# System files
+Thumbs.db
+.DS_Store

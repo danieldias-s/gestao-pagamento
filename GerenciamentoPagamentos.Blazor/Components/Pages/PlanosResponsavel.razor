@@ -1,0 +1,96 @@
+﻿@page "/responsaveis/{ResponsavelId:int}/planos"
+@using GerenciamentoPagamentos.Application.Dtos
+@using System.Net.Http.Json
+@inject HttpClient Http
+@using System.Text.Json
+@using System.Text.Json.Serialization
+
+
+<h3>Planos de Pagamento do Responsável @ResponsavelId</h3>
+
+<p>
+    <a class="btn btn-primary" href="/responsaveis/@ResponsavelId/novo-plano">
+        Novo plano
+    </a>
+</p>
+
+
+@if (loading)
+{
+    <p>Carregando planos...</p>
+}
+else if (!string.IsNullOrEmpty(error))
+{
+    <div class="alert alert-danger">@error</div>
+}
+else if (planos is null || !planos.Any())
+{
+    <p>Nenhum plano encontrado para este responsável.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Plano Id</th>
+                <th>Centro de Custo</th>
+                <th>Valor Total</th>
+                <th>Qtd. Cobranças</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var plano in planos)
+            {
+                <tr>
+                    <td>@plano.Id</td>
+                    <td>@plano.CentroDeCustoId</td>
+                    <td>@plano.ValorTotal.ToString("C")</td>
+                    <td>@plano.Cobrancas.Count</td>
+                    <td>
+                        <a class="btn btn-sm btn-primary" href="/planos/@plano.Id/cobrancas">
+                            Ver cobranças
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+}
+
+@code {
+    [Parameter] public int ResponsavelId { get; set; }
+
+    private List<PlanoDePagamentoResponseDto>? planos;
+    private bool loading = true;
+    private string? error;
+
+   
+    private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
+    {
+        Converters = { new JsonStringEnumConverter() }
+    };
+
+    protected override async Task OnParametersSetAsync()
+    {
+        loading = true;
+        error = null;
+
+        try
+        {
+            planos = await Http.GetFromJsonAsync<List<PlanoDePagamentoResponseDto>>(
+                $"responsaveis/{ResponsavelId}/planos-de-pagamento",
+                JsonOptions); 
+        }
+        catch (Exception ex)
+        {
+            error = ex.Message;
+        }
+        finally
+        {
+            loading = false;
+        }
+    }
+}
+

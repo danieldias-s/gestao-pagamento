@@ -1,0 +1,63 @@
+﻿@page "/"
+@inject NavigationManager Nav
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-sm">
+                <div class="card-body p-5">
+                    <div class="d-flex align-items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                                 style="width:72px;height:72px;font-size:28px;font-weight:700;">
+                                GP
+                            </div>
+                        </div>
+
+                        <div class="flex-grow-1">
+                            <h1 class="h3 mb-1">Gerenciamento de  Pagamentos</h1>
+                            <p class="text-muted mb-3">Sistema para gerenciar planos de pagamento de responsáveis financeiros.</p>
+
+                            <h5 class="mt-4">Objetivo</h5>
+                            <p class="small text-muted">
+                                Desenvolver uma aplicação para gerenciar planos de pagamento de responsáveis financeiros.
+                            </p>
+
+                            <h5 class="mt-3">Cada plano de pagamento</h5>
+                            <ul>
+                                <li>Pertence a um responsável financeiro.</li>
+                                <li>Possui um único centro de custo (ex.: matrícula, mensalidade, material).</li>
+                                <li>Possui um conjunto de cobranças (parcelas), onde cada cobrança tem:</li>
+                            </ul>
+
+                            <ul class="ms-4">
+                                <li>Valor</li>
+                                <li>Data de vencimento</li>
+                                <li>Método de pagamento (enum: BOLETO, PIX)</li>
+                                <li>Status (EMITIDA, PAGA, CANCELADA; VENCIDA calculada em consulta)</li>
+                            </ul>
+
+                            <p class="text-muted small">
+                                A aplicação deve permitir cadastrar, consultar e atualizar responsáveis, centros de custo, planos, cobranças e registrar pagamentos.
+                            </p>
+                   
+                            <a class="btn btn-lg btn-primary me-2" href="/responsaveis">Ir para responsáveis</a>
+
+                            <div class="mt-3 text-muted small">
+                                Dica: comece criando centros de custo se precisar de categorias customizadas antes de criar planos.
+                            </div>
+                        </div>
+                    </div>
+                </div>      
+
+                <div class="card-footer d-flex justify-content-end">
+                    <small class="text-muted">Escolas Pagamento — gerenciamento de cobranças e pagamentos</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+ 
+}

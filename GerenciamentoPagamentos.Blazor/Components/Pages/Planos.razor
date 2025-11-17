@@ -1,0 +1,155 @@
+﻿@page "/planos"
+@inject HttpClient Http
+@inject NavigationManager Nav
+@using System.Linq
+@rendermode InteractiveServer
+<h3>Planos de Pagamento</h3>
+
+@if (carregando)
+{
+    <p>Carregando...</p>
+}
+else if (!string.IsNullOrEmpty(erro))
+{
+    <div class="alert alert-danger">@erro</div>
+}
+else
+{
+    <div class="row mb-3">
+        <div class="col-4">
+            <label class="form-label">Responsável</label>
+            <select class="form-select" @bind="ResponsavelSelecionadoId">
+                <option value="0">-- selecione um responsável --</option>
+                @foreach (var r in Responsaveis)
+                {
+                    <option value="@r.Id">@r.Nome</option>
+                }
+            </select>
+        </div>
+
+        <div class="col-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100" @onclick="PesquisarPlanos">
+                Pesquisar
+            </button>
+        </div>
+    </div>
+
+    @if (ResponsavelSelecionadoId == 0)
+    {
+        <p>Selecione um responsável e clique em Pesquisar.</p>
+    }
+    else if (CarregandoPlanos)
+    {
+        <p>Carregando planos...</p>
+    }
+    else if (ListaPlanos.Count == 0)
+    {
+        <p>Nenhum plano encontrado para este responsável.</p>
+    }
+    else
+    {
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Plano Id</th>
+                    <th>Centro de Custo</th>
+                    <th>Valor Total</th>
+                    <th>Qtd. Cobranças</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var plano in ListaPlanos)
+                {
+                    <tr>
+                        <td>@plano.Id</td>
+                        <td>@plano.NomeCentroDeCusto</td>
+                        <td>@plano.ValorTotal.ToString("C")</td>
+                        <td>@plano.QuantidadeCobrancas</td>
+                        <td>
+                            <button class="btn btn-sm btn-primary"
+                                    @onclick="() => IrParaDetalhe(plano.Id)">
+                                Detalhes
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}
+
+@code {
+    private bool carregando = true;
+    private bool CarregandoPlanos = false;
+    private string? erro;
+
+    private List<ResponsavelDto> Responsaveis = new();
+    private int ResponsavelSelecionadoId { get; set; } = 0;
+
+    private List<PlanoResumoDto> ListaPlanos = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            Responsaveis = await Http.GetFromJsonAsync<List<ResponsavelDto>>("/responsaveis")
+                           ?? new List<ResponsavelDto>();
+        }
+        catch (Exception ex)
+        {
+            erro = $"Erro ao carregar responsáveis: {ex.Message}";
+        }
+        finally
+        {
+            carregando = false;
+        }
+    }
+
+    private async Task PesquisarPlanos()
+    {
+        erro = null;
+        ListaPlanos.Clear();
+
+        if (ResponsavelSelecionadoId == 0)
+            return;
+
+        CarregandoPlanos = true;
+
+        try
+        {
+            var url = $"/responsaveis/{ResponsavelSelecionadoId}/planos-de-pagamento";
+            ListaPlanos = await Http.GetFromJsonAsync<List<PlanoResumoDto>>(url)
+                         ?? new List<PlanoResumoDto>();
+        }
+        catch (Exception ex)
+        {
+            erro = $"Erro ao carregar planos: {ex.Message}";
+        }
+        finally
+        {
+            CarregandoPlanos = false;
+        }
+    }
+
+    private void IrParaDetalhe(int planoId)
+    {
+        Nav.NavigateTo($"/planos/{planoId}");
+    }
+
+  
+    public class ResponsavelDto
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+    }
+
+    public class PlanoResumoDto
+    {
+        public int Id { get; set; }
+        public int CentroDeCustoId { get; set; }
+        public string NomeCentroDeCusto { get; set; } = string.Empty;
+        public decimal ValorTotal { get; set; }
+        public int QuantidadeCobrancas { get; set; }
+    }
+}

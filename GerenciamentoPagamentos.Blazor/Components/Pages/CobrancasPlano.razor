@@ -1,0 +1,152 @@
+﻿@page "/planos/{PlanoId:int}/cobrancas"
+@using GerenciamentoPagamentos.Application.Dtos
+@using System.Net.Http.Json
+@using System.Text.Json
+@using System.Text.Json.Serialization
+@using GerenciamentoPagamentos.Domain.Enums
+@inject HttpClient Http
+
+<h3>Cobranças do Plano @PlanoId</h3>
+
+@if (loading)
+{
+    <p>Carregando cobranças...</p>
+}
+else if (!string.IsNullOrEmpty(error))
+{
+    <div class="alert alert-danger">@error</div>
+}
+else if (plano is null || plano.Cobrancas is null || !plano.Cobrancas.Any())
+{
+    <p>Nenhuma cobrança encontrada para este plano.</p>
+}
+else
+{
+    <p>
+        <strong>Responsável:</strong> @plano.ResponsavelId<br />
+        <strong>Centro de Custo:</strong> @plano.CentroDeCustoId<br />
+        <strong>Valor Total:</strong> @plano.ValorTotal.ToString("C")
+    </p>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Cobrança Id</th>
+                <th>Vencimento</th>
+                <th>Valor</th>
+                <th>Método</th>
+                <th>Status</th>
+                <th>Código Pagamento</th>
+                <th>Vencida?</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in plano.Cobrancas)
+            {
+                var vencida = c.EstaVencida;
+                var rowClass = vencida && c.Status != StatusCobranca.Paga
+                ? "table-danger"
+                : string.Empty;
+
+                <tr class="@rowClass">
+                    <td>@c.Id</td>
+                    <td>@c.DataVencimento.ToString("dd/MM/yyyy")</td>
+                    <td>@c.Valor.ToString("C")</td>
+                    <td>@c.MetodoPagamento</td>
+                    <td>@c.Status</td>
+                    <td>@c.CodigoPagamento</td>
+                    <td>@(vencida ? "Sim" : "Não")</td>
+                    <td>
+                        @if (c.Status != StatusCobranca.Paga && c.Status != StatusCobranca.Cancelada)
+                        {
+                            <a class="btn btn-sm btn-success" href="/cobrancas/@c.Id/pagar">
+                                Registrar pagamento
+                            </a>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<p>
+    <a href="/responsaveis/@plano?.ResponsavelId/planos" class="btn btn-secondary">
+        Voltar para planos do responsável
+    </a>
+</p>
+
+@code {
+    [Parameter] public int PlanoId { get; set; }
+
+    private PlanoDePagamentoResponseDto? plano;
+    private bool loading = true;
+    private string? error;
+
+ 
+    private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
+    {
+        Converters = { new JsonStringEnumConverter() }
+    };
+
+    protected override async Task OnParametersSetAsync()
+    {
+        await CarregarPlanoAsync();
+    }
+
+    private async Task CarregarPlanoAsync()
+    {
+        loading = true;
+        error = null;
+
+        try
+        {
+            plano = await Http.GetFromJsonAsync<PlanoDePagamentoResponseDto>(
+                $"planos-de-pagamento/{PlanoId}",
+                JsonOptions);
+        }
+        catch (Exception ex)
+        {
+            error = ex.Message;
+        }
+        finally
+        {
+            loading = false;
+            StateHasChanged();
+        }
+    }
+
+    private async Task RegistrarPagamentoAsync(CobrancaResponseDto cobranca)
+    {
+        error = null;
+
+        try
+        {
+            var dto = new RegistrarPagamentoDto
+            {
+                ValorPago = cobranca.Valor,          
+                DataPagamento = DateTime.Today
+            };
+
+            var response = await Http.PostAsJsonAsync(
+                $"cobrancas/{cobranca.Id}/pagamentos",
+                dto,
+                JsonOptions);
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var conteudo = await response.Content.ReadAsStringAsync();
+                error = $"Erro ao registrar pagamento: {conteudo}";
+                return;
+            }
+
+           
+            await CarregarPlanoAsync();
+        }
+        catch (Exception ex)
+        {
+            error = ex.Message;
+        }
+    }
+}

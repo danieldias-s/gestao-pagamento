@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\novoplano.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\novoplano.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.infrastructure\\data\\pagamentosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D9C477-87FA-4F38-AAE4-66BD6FF5824B}|GerenciamentoPagamentos.Infrastructure\\GerenciamentoPagamentos.Infrastructure.csproj|solutionrelative:gerenciamentopagamentos.infrastructure\\data\\pagamentosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00356DEF-4148-4E9E-A80F-76C8A5FB848A}|GerenciamentoPagamentos.Domain\\GerenciamentoPagamentos.Domain.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.domain\\entities\\cobranca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00356DEF-4148-4E9E-A80F-76C8A5FB848A}|GerenciamentoPagamentos.Domain\\GerenciamentoPagamentos.Domain.csproj|solutionrelative:gerenciamentopagamentos.domain\\entities\\cobranca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00356DEF-4148-4E9E-A80F-76C8A5FB848A}|GerenciamentoPagamentos.Domain\\GerenciamentoPagamentos.Domain.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.domain\\entities\\centrodecusto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00356DEF-4148-4E9E-A80F-76C8A5FB848A}|GerenciamentoPagamentos.Domain\\GerenciamentoPagamentos.Domain.csproj|solutionrelative:gerenciamentopagamentos.domain\\entities\\centrodecusto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.application\\services\\planodepagamentoappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|solutionrelative:gerenciamentopagamentos.application\\services\\planodepagamentoappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.application\\dtos\\criarplanodepagamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5C346C-FA8E-4571-A57C-8A1262354A6E}|GerenciamentoPagamentos.Application\\GerenciamentoPagamentos.Application.csproj|solutionrelative:gerenciamentopagamentos.application\\dtos\\criarplanodepagamentodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\controllers\\responsaveiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\controllers\\responsaveiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\controllers\\planosdepagamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\controllers\\planosdepagamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\controllers\\cobrancascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\controllers\\cobrancascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos\\controllers\\centrosdecustocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96657344-72E0-4C4B-A7A8-EECD26874027}|GerenciamentoPagamentos\\GerenciamentoPagamentos.csproj|solutionrelative:gerenciamentopagamentos\\controllers\\centrosdecustocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\responsaveis.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\responsaveis.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\planosresponsavel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\planosresponsavel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\planos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\planos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\pagamentocobranca.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\pagamentocobranca.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\planodetalhe.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\planodetalhe.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|c:\\users\\daniel\\source\\repos\\gerenciamentopagamentos\\gerenciamentopagamentos.blazor\\components\\pages\\novoresponsavel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69F730D9-633A-460B-B15E-17C52BADD993}|GerenciamentoPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj|solutionrelative:gerenciamentopagamentos.blazor\\components\\pages\\novoresponsavel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T12:43:38.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CentroDeCusto.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:00:40.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlanoDePagamentoAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAqwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:59:38.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CriarPlanoDePagamentoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:59:30.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Program.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Program.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:59:07.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponsaveisController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:58:50.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:55:20.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PagamentosDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwFEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:01:24.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NovoPlano.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:55:24.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cobranca.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAiwHAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:00:45.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlanosDePagamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:58:34.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CobrancasController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAqwFoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:57:35.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CentrosDeCustoController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:57:24.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\appsettings.json",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\appsettings.json",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\appsettings.json",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T10:57:11.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Program.cs",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Program.cs",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:57:10.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\App.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\App.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:57:06.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:57:04.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Responsaveis.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:57:01.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlanosResponsavel.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:56:57.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Planos.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:56:49.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PlanoDetalhe.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAEoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:55:50.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PagamentoCobranca.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:55:37.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NovoResponsavel.razor",
+              "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
+              "RelativeDocumentMoniker": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
+              "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GerenciamentoPagamentos\\GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
+              "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T10:55:30.922Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

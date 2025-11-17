@@ -1,0 +1,68 @@
+﻿@page "/responsaveis/novo"
+@using Microsoft.AspNetCore.Components.Forms
+@inject HttpClient Http
+@inject NavigationManager Nav
+@rendermode InteractiveServer
+
+<h3>Novo Responsável</h3>
+
+@if (!string.IsNullOrEmpty(error))
+{
+    <div class="alert alert-danger">@error</div>
+}
+
+<EditForm Model="@model"
+          FormName="NovoResponsavelForm"
+          OnValidSubmit="SalvarAsync">
+
+    <DataAnnotationsValidator />
+
+
+    <div class="mb-3">
+        <label class="form-label">Nome do Responsável</label>
+        <InputText @bind-Value="model.Nome" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary" type="submit">Salvar</button>
+</EditForm>
+
+@code {
+    private ResponsavelInput model = new();
+    private string? error;
+
+    public NovoResponsavel()
+    {
+        Console.WriteLine(">>> Componente NovoResponsavel INSTANCIADO");
+    }
+
+    private async Task SalvarAsync()
+    {
+        error = null;
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("responsaveis", model);
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var txt = await response.Content.ReadAsStringAsync();
+                error = $"Erro ao salvar: {txt}";
+                return;
+            }
+
+            Nav.NavigateTo("/responsaveis", forceLoad: true);
+        }
+        catch (Exception ex)
+        {
+            error = ex.Message;
+        }
+    }
+
+    private void Cancelar()
+        => Nav.NavigateTo("/responsaveis");
+
+    public class ResponsavelInput
+    {
+        public string Nome { get; set; } = string.Empty;
+    }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "EscolaPagamentos\\GerenciamentoPagamentos.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EscolaPagamentos.Blazor\\GerenciamentoPagamentos.Blazor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

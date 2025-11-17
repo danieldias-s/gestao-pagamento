@@ -1,0 +1,119 @@
+﻿@page "/centros-de-custo"
+@rendermode InteractiveServer
+
+<h3>Centros de Custo</h3>
+
+<EditForm Model="@novoCentro" OnValidSubmit="@CriarCentro" FormName="CriarCentroForm">
+
+
+    <div class="mb-3">
+        <label>Nome</label>
+        <InputText class="form-control" @bind-Value="novoCentro.Nome" />
+    </div>
+
+    <button class="btn btn-primary" type="submit" disabled="@carregando">
+        @(carregando ? "Salvando..." : "Salvar")
+    </button>
+
+    @if (!string.IsNullOrEmpty(mensagemErro))
+    {
+        <div class="alert alert-danger mt-2">@mensagemErro</div>
+    }
+
+    @if (!string.IsNullOrEmpty(mensagemSucesso))
+    {
+        <div class="alert alert-success mt-2">@mensagemSucesso</div>
+    }
+</EditForm>
+
+<hr />
+
+<h5>Lista de Centros de Custo</h5>
+
+@if (lista == null)
+{
+    <p>Carregando...</p>
+}
+else if (!lista.Any())
+{
+    <p>Nenhum centro de custo cadastrado.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in lista)
+            {
+                <tr>
+                    <td>@c.Id</td>
+                    <td>@c.Nome</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    [Inject] public HttpClient Http { get; set; } = default!;
+
+    private List<CentroDeCustoDto>? lista;
+    private CriarCentroDeCustoRequest novoCentro = new();
+    private bool carregando = false;
+    private string? mensagemErro;
+    private string? mensagemSucesso;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CarregarLista();
+    }
+
+    private async Task CarregarLista()
+    {
+        lista = await Http.GetFromJsonAsync<List<CentroDeCustoDto>>("centros-de-custo");
+    }
+
+    private async Task CriarCentro()
+    {
+        mensagemErro = null;
+        mensagemSucesso = null;
+        carregando = true;
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("centros-de-custo", novoCentro);
+
+            if (response.IsSuccessStatusCode)
+            {
+                mensagemSucesso = "Centro de custo criado com sucesso!";
+                novoCentro = new();
+                await CarregarLista();
+            }
+            else
+            {
+                var msg = await response.Content.ReadAsStringAsync();
+                mensagemErro = $"Erro ao criar: {msg}";
+            }
+        }
+        finally
+        {
+            carregando = false;
+        }
+    }
+
+    public class CriarCentroDeCustoRequest
+    {
+        public string Nome { get; set; } = string.Empty;
+    }
+
+    public class CentroDeCustoDto
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+    }
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CentrosDeCustoController",
+    "Method": "Criar",
+    "RelativePath": "centros-de-custo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GerenciamentoPagamentos.Controllers.CentrosDeCustoController\u002BCriarCentroDeCustoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CentrosDeCustoController",
+    "Method": "Listar",
+    "RelativePath": "centros-de-custo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CobrancasController",
+    "Method": "ObterPorId",
+    "RelativePath": "cobrancas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CobrancasController",
+    "Method": "Cancelar",
+    "RelativePath": "cobrancas/{id}/cancelar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "GerenciamentoPagamentos.Application.Dtos.CancelarCobrancaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CobrancasController",
+    "Method": "RegistrarPagamento",
+    "RelativePath": "cobrancas/{id}/pagamentos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "GerenciamentoPagamentos.Application.Dtos.RegistrarPagamentoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.PlanosDePagamentoController",
+    "Method": "Criar",
+    "RelativePath": "planos-de-pagamento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "GerenciamentoPagamentos.Application.Dtos.CriarPlanoDePagamentoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.PlanosDePagamentoController",
+    "Method": "ObterPorId",
+    "RelativePath": "planos-de-pagamento/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.PlanosDePagamentoController",
+    "Method": "ObterTotal",
+    "RelativePath": "planos-de-pagamento/{id}/total",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.ResponsaveisController",
+    "Method": "Criar",
+    "RelativePath": "responsaveis",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GerenciamentoPagamentos.Controllers.ResponsaveisController\u002BCriarResponsavelRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.ResponsaveisController",
+    "Method": "Listar",
+    "RelativePath": "responsaveis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[GerenciamentoPagamentos.Application.Dtos.ResponsavelDto, GerenciamentoPagamentos.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.ResponsaveisController",
+    "Method": "ObterPorId",
+    "RelativePath": "responsaveis/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CobrancasController",
+    "Method": "ObterPorResponsavel",
+    "RelativePath": "responsaveis/{responsavelId}/cobrancas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "responsavelId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.CobrancasController",
+    "Method": "ObterQuantidadePorResponsavel",
+    "RelativePath": "responsaveis/{responsavelId}/cobrancas/quantidade",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "responsavelId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GerenciamentoPagamentos.Controllers.PlanosDePagamentoController",
+    "Method": "ObterPorResponsavel",
+    "RelativePath": "responsaveis/{responsavelId}/planos-de-pagamento",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "responsavelId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

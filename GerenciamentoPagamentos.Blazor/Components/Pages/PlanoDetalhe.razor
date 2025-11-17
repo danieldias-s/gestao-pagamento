@@ -1,0 +1,153 @@
+﻿@page "/planos/{PlanoId:int}"
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<h3>Detalhes do Plano de Pagamento</h3>
+
+@if (carregando)
+{
+    <p>Carregando...</p>
+}
+else if (erro != null)
+{
+    <div class="alert alert-danger">@erro</div>
+}
+else if (Plano is null)
+{
+    <p>Plano não encontrado.</p>
+}
+else
+{
+    <div class="mb-3">
+        <button class="btn btn-secondary mb-3" @onclick="Voltar">Voltar</button>
+
+        <dl class="row">
+            <dt class="col-sm-3">Plano Id</dt>
+            <dd class="col-sm-9">@Plano.Id</dd>
+
+            <dt class="col-sm-3">Responsável Id</dt>
+            <dd class="col-sm-9">@Plano.ResponsavelId</dd>
+
+            <dt class="col-sm-3">Centro de Custo</dt>
+            <dd class="col-sm-9">@Plano.CentroDeCustoNome (@Plano.CentroDeCustoId)</dd>
+
+            <dt class="col-sm-3">Valor Total do Plano</dt>
+            <dd class="col-sm-9">@ValorTotal.ToString("C")</dd>
+        </dl>
+    </div>
+
+    <h5>Cobranças</h5>
+
+    @if (Plano.Cobrancas is null || !Plano.Cobrancas.Any())
+    {
+        <p>Nenhuma cobrança cadastrada para este plano.</p>
+    }
+    else
+    {
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Valor</th>
+                    <th>Vencimento</th>
+                    <th>Método</th>
+                    <th>Código Pagamento</th>
+                    <th>Status</th>
+                    <th>Vencida?</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Plano.Cobrancas.OrderBy(c => c.DataVencimento))
+                {
+                    <tr>
+                        <td>@c.Id</td>
+                        <td>@c.Valor.ToString("C")</td>
+                        <td>@c.DataVencimento.ToString("dd/MM/yyyy")</td>
+                        <td>@c.MetodoPagamento</td>
+                        <td>@c.CodigoPagamento</td>
+                        <td>@c.Status</td>
+                        <td>
+                          
+
+                            @if (string.Equals(c.Status?.Trim(), "PAGA", StringComparison.OrdinalIgnoreCase)
+                                            || string.Equals(c.Status?.Trim(), "CANCELADA", StringComparison.OrdinalIgnoreCase))
+                            {
+                                
+                            }
+                            else if (DateTime.Today > c.DataVencimento.Date)
+                            {
+                                <span class="badge bg-danger">VENCIDA</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-success">Em dia</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}
+
+@code {
+    [Parameter] public int PlanoId { get; set; }
+
+    private bool carregando = true;
+    private string? erro;
+    private PlanoDetalheDto? Plano;
+    private decimal ValorTotal;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            Plano = await Http.GetFromJsonAsync<PlanoDetalheDto>($"/planos-de-pagamento/{PlanoId}");
+            ValorTotal = await Http.GetFromJsonAsync<decimal>($"/planos-de-pagamento/{PlanoId}/total");
+        }
+        catch (Exception ex)
+        {
+            erro = $"Erro ao carregar plano: {ex.Message}";
+        }
+        finally
+        {
+            carregando = false;
+        }
+    }
+
+    private bool IsVencida(CobrancaDto c)
+    {
+        if (c.Status == "PAGA" || c.Status == "CANCELADA")
+            return false;
+
+        return DateTime.Today > c.DataVencimento.Date;
+    }
+
+    private Task Voltar()
+    {
+        
+        Nav.NavigateTo("/planos");
+        return Task.CompletedTask;
+    }
+
+    public class PlanoDetalheDto
+    {
+        public int Id { get; set; }
+        public int ResponsavelId { get; set; }
+
+        public int CentroDeCustoId { get; set; }
+        public string CentroDeCustoNome { get; set; } = string.Empty;
+
+        public List<CobrancaDto> Cobrancas { get; set; } = new();
+    }
+
+    public class CobrancaDto
+    {
+        public int Id { get; set; }
+        public decimal Valor { get; set; }
+        public DateTime DataVencimento { get; set; }
+        public string MetodoPagamento { get; set; } = string.Empty;
+        public string CodigoPagamento { get; set; } = string.Empty;
+        public string Status { get; set; } = string.Empty;
+    }
+}

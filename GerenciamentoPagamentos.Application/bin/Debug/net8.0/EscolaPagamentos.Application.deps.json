@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EscolaPagamentos.Application/1.0.0": {
+        "dependencies": {
+          "EscolaPagamentos.Domain": "1.0.0"
+        },
+        "runtime": {
+          "EscolaPagamentos.Application.dll": {}
+        }
+      },
+      "EscolaPagamentos.Domain/1.0.0": {
+        "runtime": {
+          "EscolaPagamentos.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EscolaPagamentos.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EscolaPagamentos.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

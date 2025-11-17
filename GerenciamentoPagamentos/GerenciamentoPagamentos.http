@@ -1,0 +1,6 @@
+@GerenciamentoPagamentos_HostAddress = http://localhost:5063
+
+GET {{GerenciamentoPagamentos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
