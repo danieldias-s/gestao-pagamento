@@ -114,8 +114,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Layout\\NavMenu.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T12:43:38.546Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T12:43:38.546Z"
             },
             {
               "$type": "Document",
@@ -127,8 +126,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Domain\\Entities\\CentroDeCusto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:00:40.181Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:00:40.181Z"
             },
             {
               "$type": "Document",
@@ -140,8 +138,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Application\\Services\\PlanoDePagamentoAppService.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAqwDsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:59:38.984Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:59:38.984Z"
             },
             {
               "$type": "Document",
@@ -153,8 +150,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Application\\Dtos\\CriarPlanoDePagamentoDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:59:30.887Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:59:30.887Z"
             },
             {
               "$type": "Document",
@@ -166,8 +162,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:59:07.748Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:59:07.748Z"
             },
             {
               "$type": "Document",
@@ -179,8 +174,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\ResponsaveisController.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAIwC4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:58:50.457Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:58:50.457Z"
             },
             {
               "$type": "Document",
@@ -205,8 +199,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Infrastructure\\Data\\PagamentosDbContext.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAUwFEAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:01:24.331Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:01:24.331Z"
             },
             {
               "$type": "Document",
@@ -218,8 +211,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoPlano.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAM0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:55:24.797Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:55:24.797Z"
             },
             {
               "$type": "Document",
@@ -231,8 +223,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Domain\\Entities\\Cobranca.cs",
               "ViewState": "AgIAAFsAAAAAAAAAAAAiwHAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:00:45.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:00:45.336Z"
             },
             {
               "$type": "Document",
@@ -244,8 +235,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\PlanosDePagamentoController.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAowDsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:58:34.558Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:58:34.558Z"
             },
             {
               "$type": "Document",
@@ -257,8 +247,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\CobrancasController.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAqwFoAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:57:35.79Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:35.79Z"
             },
             {
               "$type": "Document",
@@ -270,8 +259,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos\\Controllers\\CentrosDeCustoController.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:57:24.728Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:24.728Z"
             },
             {
               "$type": "Document",
@@ -283,8 +271,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-17T10:57:11.947Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:11.947Z"
             },
             {
               "$type": "Document",
@@ -296,8 +283,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T10:57:10.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:10.537Z"
             },
             {
               "$type": "Document",
@@ -309,8 +295,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\App.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:57:06.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:06.499Z"
             },
             {
               "$type": "Document",
@@ -322,8 +307,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\_Imports.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:57:04.883Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:04.883Z"
             },
             {
               "$type": "Document",
@@ -335,8 +319,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Responsaveis.razor",
               "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:57:01.44Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:57:01.44Z"
             },
             {
               "$type": "Document",
@@ -348,8 +331,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanosResponsavel.razor",
               "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:56:57.849Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:56:57.849Z"
             },
             {
               "$type": "Document",
@@ -361,8 +343,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\Planos.razor",
               "ViewState": "AgIAAHsAAAAAAAAAAAAAAIsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:56:49.716Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:56:49.716Z"
             },
             {
               "$type": "Document",
@@ -374,8 +355,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PlanoDetalhe.razor",
               "ViewState": "AgIAAIoAAAAAAAAAAAAAAEoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:55:50.217Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:55:50.217Z"
             },
             {
               "$type": "Document",
@@ -387,8 +367,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\PagamentoCobranca.razor",
               "ViewState": "AgIAAHUAAAAAAAAAAAAAAIUAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:55:37.946Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:55:37.946Z"
             },
             {
               "$type": "Document",
@@ -400,8 +379,7 @@
               "RelativeToolTip": "GerenciamentoPagamentos.Blazor\\Components\\Pages\\NovoResponsavel.razor",
               "ViewState": "AgIAADwAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-17T10:55:30.922Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T10:55:30.922Z"
             }
           ]
         }

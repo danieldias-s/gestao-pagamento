@@ -4,8 +4,8 @@
 *.suo
 
 # Build directories
-bin/
-obj/
+**/bin/
+**/obj/
 
 # Logs
 *.log
